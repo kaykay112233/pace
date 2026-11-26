@@ -45,7 +45,6 @@ reinvests all profit, so frozen payouts or ad-account bans are a serious risk.
 | 4 | CJSPU961168477 | Dog paw cleaner cup, S/M/L | $4 |
 - 4 of 5 free requests used. CJ replies in about 1-3 days; quotes appear under My CJ > Sourcing.
 - Each request asks for tiered pricing, MOQ, EU-warehouse stocking and fulfilment, shipping cost and time to the target countries, and sample cost.
-- Note: the chat gives two different IDs for request 4 in places (the table says ...477; this is the value the summary used).
 
 ## Decision thresholds
 - tuckr is viable again if a quote lands at about EUR 10-12 per unit including shipping.
